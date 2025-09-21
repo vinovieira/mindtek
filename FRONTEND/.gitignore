@@ -1,0 +1,43 @@
+# Android/Gradle standard ignores
+.gradle/
+/local.properties
+/.idea/
+/.DS_Store
+/build/
+app/build/
+**/build/
+.cxx/
+
+# Keystores (não versionar)
+*.jks
+*.keystore
+*.keystore.properties
+keystore.properties
+
+# Google/Firebase
+google-services.json
+GoogleService-Info.plist
+**/google-services.json
+**/GoogleService-Info.plist
+firebase.json
+
+# Logs e caches
+*.log
+captures/
+.cache/
+
+# Artifacts
+*.apk
+*.aab
+*.ap_*
+*.dex
+*.class
+
+# Misc
+*.iml
+.idea/
+*.swp
+*.swo
+
+# Gradle Wrapper (permitido), mas ignorar caches locais
+!.gradle/wrapper/gradle-wrapper.jar
