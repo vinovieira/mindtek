@@ -1,0 +1,201 @@
+<resources>
+    <!-- Nome e Descrição da Aplicação -->
+    <string name="app_name">Mindtek</string>
+    <string name="app_description">Bem-estar mental</string>
+    <string name="app_tagline">Respire. Relaxe. Renove-se.</string>
+
+    <!-- Mensagens de Boas-vindas -->
+    <string name="welcome_message">Bem-vindo ao Mindtek</string>
+    <string name="welcome_subtitle">Seu espaço seguro para cuidar da saúde emocional</string>
+    <string name="welcome_breathing">Respire fundo, você está seguro aqui</string>
+    <string name="welcome_journey">Comece sua jornada de autoconhecimento e bem-estar</string>
+
+    <!-- Autenticação -->
+    <string name="login_title">Que bom ter você de volta!</string>
+    <string name="login_subtitle">Entre para continuar sua jornada de bem-estar</string>
+    <string name="login_email_hint">seu.email@exemplo.com</string>
+    <string name="login_password_hint">Sua senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_no_account">Ainda não tem uma conta?</string>
+    <string name="login_register_link">Cadastre-se aqui</string>
+
+    <string name="register_title">Vamos começar juntos!</string>
+    <string name="register_subtitle">Crie sua conta e comece sua transformação</string>
+    <string name="register_name_hint">Seu nome completo</string>
+    <string name="register_email_hint">seu.email@exemplo.com</string>
+    <string name="register_password_hint">Crie uma senha segura</string>
+    <string name="register_confirm_hint">Confirme sua senha</string>
+    <string name="register_button">Criar Conta</string>
+    <string name="register_terms">Eu aceito os</string>
+    <string name="register_terms_link">Termos de Uso e Política de Privacidade</string>
+    <string name="register_has_account">Já tem uma conta?</string>
+    <string name="register_login_link">Faça login aqui</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Olá! Como você está se sentindo hoje?</string>
+    <string name="home_breathing_reminder">Respire fundo, você está seguro</string>
+    <string name="home_description">O Mindtek é seu companheiro para momentos de calma e reflexão.
+        Aqui você encontra exercícios guiados, acompanhamento emocional e um espaço seguro para
+        cuidar da sua saúde mental.</string>
+    <string name="home_immediate_help">Precisa de apoio agora?</string>
+    <string name="home_emotion_guide">Escolha como está se sentindo para acessar exercícios
+        personalizados</string>
+    <string name="home_checkin_button">Fazer meu Check-in Emocional</string>
+
+    <!-- Emoções -->
+    <string name="emotion_panic">Pânico</string>
+    <string name="emotion_panic_desc">Sensação intensa de medo e descontrole</string>
+    <string name="emotion_anxiety">Ansiedade</string>
+    <string name="emotion_anxiety_desc">Preocupação e nervosismo persistentes</string>
+    <string name="emotion_anger">Raiva</string>
+    <string name="emotion_anger_desc">Sentimento forte de descontentamento</string>
+    <string name="emotion_fear">Medo</string>
+    <string name="emotion_fear_desc">Apreensão diante de ameaça percebida</string>
+
+    <!-- Check-in -->
+    <string name="checkin_title">Vamos conversar sobre como você está?</string>
+    <string name="checkin_subtitle">Este momento é só seu, seja honesto consigo mesmo</string>
+    <string name="checkin_emotions_title">Como você está se sentindo?</string>
+    <string name="checkin_work_title">E no trabalho, como vai?</string>
+    <string name="checkin_alerts_title">Há algo que está te preocupando?</string>
+    <string name="checkin_relationships_title">Como estão suas relações?</string>
+    <string name="checkin_communication_title">Como está sua comunicação?</string>
+    <string name="checkin_leadership_title">E sua liderança?</string>
+    <string name="checkin_summary_title">Vamos revisar juntos</string>
+    <string name="checkin_next_button">Próximo</string>
+    <string name="checkin_finish_button">Finalizar Check-in</string>
+
+    <!-- Exercícios -->
+    <string name="exercise_duration">Duração da sessão</string>
+    <string name="exercise_audio">Som ambiente (opcional)</string>
+    <string name="exercise_no_audio">Sem som</string>
+    <string name="exercise_forest_sound">Som da Floresta</string>
+    <string name="exercise_rain_sound">Som da Chuva</string>
+    <string name="exercise_white_noise">Ruído Branco</string>
+
+    <!-- Exercício de Raiva -->
+    <string name="exercise_anger_title">Transformando a Raiva em Calma</string>
+    <string name="exercise_anger_desc">A raiva é uma emoção natural. Vamos transformá-la em energia
+        positiva através da respiração consciente. Siga o ritmo do círculo e encontre seu centro.</string>
+    <string name="exercise_anger_inspire">Inspire</string>
+    <string name="exercise_anger_expire">Expire</string>
+    <string name="exercise_anger_start">Começar Sessão</string>
+    <string name="exercise_anger_stop">Pausar</string>
+    <string name="exercise_anger_back">Voltar para Home</string>
+
+    <!-- Exercício de Ansiedade -->
+    <string name="exercise_anxiety_title">mindtekndo a Ansiedade</string>
+    <string name="exercise_anxiety_desc">A ansiedade pode ser avassaladora, mas você tem o poder de
+        acalmá-la. Respire com intenção e observe como a tranquilidade retorna.</string>
+
+    <!-- Exercício de Medo -->
+    <string name="exercise_fear_title">Enfrentando o Medo</string>
+    <string name="exercise_fear_desc">O medo é um protetor, mas às vezes exagera. Vamos acalmá-lo
+        juntos através da respiração consciente e da presença no momento.</string>
+
+    <!-- Exercício de Pânico -->
+    <string name="exercise_panic_title">Superando o Pânico</string>
+    <string name="exercise_panic_desc">Você está seguro. O pânico é temporário. Vamos respirar
+        juntos e trazer você de volta ao momento presente.</string>
+
+    <!-- Progresso -->
+    <string name="progress_title">Seu Progresso</string>
+    <string name="progress_overview">Visão Geral</string>
+    <string name="progress_trends">Tendências</string>
+    <string name="progress_history">Histórico</string>
+    <string name="progress_weekly_avg">Média Semanal</string>
+    <string name="progress_monthly_trend">Tendência Mensal</string>
+    <string name="progress_total_sessions">Total de Sessões</string>
+    <string name="progress_current_streak">Sequência Atual</string>
+    <string name="progress_improving">Melhorando</string>
+    <string name="progress_stable">Estável</string>
+    <string name="progress_needs_attention">Precisa de Atenção</string>
+
+    <!-- Suporte -->
+    <string name="support_title">Canal de Apoio</string>
+    <string name="support_subtitle">Estamos aqui para você</string>
+    <string name="support_chat">Chat de Apoio</string>
+    <string name="support_faq">Perguntas Frequentes</string>
+    <string name="support_privacy">Privacidade</string>
+    <string name="support_chat_placeholder">Digite sua mensagem...</string>
+    <string name="support_chat_send">Enviar</string>
+    <string name="support_emergency">Se você está em crise, procure ajuda profissional imediatamente</string>
+
+    <!-- Termos e Privacidade -->
+    <string name="terms_title">Termos de Uso</string>
+    <string name="terms_content">Ao utilizar o Mindtek, você concorda com os seguintes termos:\n\n•
+        Você é responsável pelas informações inseridas\n• O app não substitui acompanhamento
+        profissional\n• Seu uso deve respeitar a legislação vigente\n• Comprometemo-nos a proteger
+        sua privacidade</string>
+    <string name="privacy_title">Política de Privacidade</string>
+    <string name="privacy_content">• Suas informações são armazenadas com segurança\n• Não
+        compartilhamos dados com terceiros sem consentimento\n• Você pode solicitar exclusão de
+        dados a qualquer momento\n• Utilizamos criptografia para proteger seus dados</string>
+    <string name="terms_back_button">Voltar ao Registro</string>
+
+    <!-- Estados e Mensagens -->
+    <string name="loading_message">Carregando...</string>
+    <string name="loading_patience">Respire fundo enquanto carregamos</string>
+    <string name="error_message">Ops! Algo deu errado</string>
+    <string name="error_try_again">Tente novamente</string>
+    <string name="error_connection">Verifique sua conexão com a internet</string>
+    <string name="success_message">Perfeito! Operação realizada com sucesso</string>
+    <string name="success_checkin">Check-in salvo com sucesso!</string>
+    <string name="success_exercise">Sessão concluída! Como você se sente?</string>
+
+    <!-- Validações -->
+    <string name="validation_required_field">Este campo é obrigatório</string>
+    <string name="validation_invalid_email">Email inválido</string>
+    <string name="validation_password_mismatch">As senhas não coincidem</string>
+    <string name="validation_password_short">A senha deve ter pelo menos 6 caracteres</string>
+    <string name="validation_name_short">O nome deve ter pelo menos 2 caracteres</string>
+
+    <!-- Navegação -->
+    <string name="nav_home">Início</string>
+    <string name="nav_checkin">Check-in</string>
+    <string name="nav_progress">Progresso</string>
+    <string name="nav_support">Apoio</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_logout">Sair</string>
+
+    <!-- Botões Gerais -->
+    <string name="button_continue">Continuar</string>
+    <string name="button_back">Voltar</string>
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_save">Salvar</string>
+    <string name="button_edit">Editar</string>
+    <string name="button_delete">Excluir</string>
+    <string name="button_confirm">Confirmar</string>
+    <string name="button_retry">Tentar Novamente</string>
+
+    <!-- Mensagens Motivacionais -->
+    <string name="motivation_1">Cada respiração é uma nova oportunidade</string>
+    <string name="motivation_2">Você é mais forte do que imagina</string>
+    <string name="motivation_3">A calma está sempre dentro de você</string>
+    <string name="motivation_4">Um passo de cada vez, você vai longe</string>
+    <string name="motivation_5">Seu bem-estar é uma prioridade</string>
+    <string name="motivation_6">Respire fundo, você está no controle</string>
+    <string name="motivation_7">A paz começa com uma respiração</string>
+    <string name="motivation_8">Você merece se sentir bem</string>
+
+    <!-- Dicas e Conselhos -->
+    <string name="tip_breathing">Respire fundo pelo nariz, expire pela boca</string>
+    <string name="tip_present">Foque no momento presente</string>
+    <string name="tip_gentle">Seja gentil consigo mesmo</string>
+    <string name="tip_consistency">A consistência é mais importante que a perfeição</string>
+    <string name="tip_progress">Cada pequeno progresso conta</string>
+    <string name="tip_support">Não hesite em buscar apoio quando precisar</string>
+
+    <!-- Feedback e Avaliações -->
+    <string name="feedback_question">Como você se sente agora?</string>
+    <string name="feedback_better">Melhor</string>
+    <string name="feedback_same">O mesmo</string>
+    <string name="feedback_worse">Pior</string>
+    <string name="feedback_thanks">Obrigado por compartilhar!</string>
+
+    <!-- Notificações -->
+    <string name="notification_checkin_reminder">Hora do seu check-in diário</string>
+    <string name="notification_breathing_reminder">Que tal uma pausa para respirar?</string>
+    <string name="notification_progress">Veja como você evoluiu esta semana!</string>
+    <string name="notification_motivation">Lembre-se: você está fazendo um ótimo trabalho</string>
+</resources>
